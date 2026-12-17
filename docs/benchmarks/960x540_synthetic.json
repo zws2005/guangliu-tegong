@@ -1,0 +1,25 @@
+{
+  "game": "Flow Agent: Neon Breakout",
+  "resolution": "960x540",
+  "vision": "synthetic",
+  "synthetic_vision": true,
+  "frames_sampled": 4912,
+  "duration_s": 20.0,
+  "avg_frame_ms": 4.062,
+  "avg_fps": 246.2,
+  "min_fps": 42.4,
+  "p99_frame_ms": 6.298,
+  "p99_fps": 158.8,
+  "max_frame_ms": 23.562,
+  "enemies_at_end": 11,
+  "particles_at_end": 74,
+  "bullets_at_end": 10,
+  "seed": 2026,
+  "platform": "Windows-11-10.0.22631-SP0",
+  "python": "3.13.2",
+  "versions": {
+    "pygame": "2.6.1",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5"
+  }
+}

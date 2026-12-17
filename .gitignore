@@ -1,0 +1,9 @@
+.venv/
+build/
+release/
+__pycache__/
+*.py[cod]
+_tmp*
+.pytest_cache/
+.DS_Store
+Thumbs.db

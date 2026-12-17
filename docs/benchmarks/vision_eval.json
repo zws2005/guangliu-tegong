@@ -1,0 +1,37 @@
+{
+  "frames": 744,
+  "cycles": 2,
+  "warmup_frames": 20,
+  "move": {
+    "truth_events": 6,
+    "detected_runs": 6,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "latency_mean_s": 0.2222,
+    "latency_max_s": 0.2667
+  },
+  "jump": {
+    "truth_events": 2,
+    "detected_runs": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "latency_mean_s": 0.0667
+  },
+  "shoot": {
+    "energy_on_frames": 232,
+    "recall": 1.0,
+    "idle_false_positive": 0.0
+  },
+  "idle": {
+    "frames": 96,
+    "move_false_positive": 0.0,
+    "jump_false_positive": 0.0
+  },
+  "performance": {
+    "active_ratio": 0.395,
+    "frame_ms_mean": 4.55,
+    "frame_ms_p95": 6.463
+  }
+}

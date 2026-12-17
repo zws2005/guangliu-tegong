@@ -1,0 +1,519 @@
+{
+  "core": [
+    {
+      "file": "images/player/agent_sheet.png",
+      "label": "主角 8 帧精灵表",
+      "expected": [
+        1024,
+        128
+      ],
+      "exists": true,
+      "size": [
+        1024,
+        128
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/soldier_sheet.png",
+      "label": "地面机兵 4 帧",
+      "expected": [
+        384,
+        96
+      ],
+      "exists": true,
+      "size": [
+        384,
+        96
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/drone_sheet.png",
+      "label": "无人机 4 帧",
+      "expected": [
+        384,
+        96
+      ],
+      "exists": true,
+      "size": [
+        384,
+        96
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/boss_sheet.png",
+      "label": "BOSS 4 帧",
+      "expected": [
+        1280,
+        320
+      ],
+      "exists": true,
+      "size": [
+        1280,
+        320
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/sky.png",
+      "label": "天空背景",
+      "expected": [
+        1920,
+        720
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        720
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/midground.png",
+      "label": "中景层",
+      "expected": [
+        1920,
+        720
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        720
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/ground.png",
+      "label": "地面层",
+      "expected": [
+        1920,
+        160
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        160
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/ui/title_bg.png",
+      "label": "标题插画",
+      "expected": [
+        1920,
+        1080
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    }
+  ],
+  "optional": [
+    {
+      "file": "images/player/agent_echo_sheet.png",
+      "label": "2P「回声」8 帧",
+      "expected": [
+        1024,
+        128
+      ],
+      "exists": true,
+      "size": [
+        1024,
+        128
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/bulwark_sheet.png",
+      "label": "重装盾兵 4 帧",
+      "expected": [
+        384,
+        96
+      ],
+      "exists": true,
+      "size": [
+        384,
+        96
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/burrower_sheet.png",
+      "label": "钻地机兵 4 帧",
+      "expected": [
+        384,
+        96
+      ],
+      "exists": true,
+      "size": [
+        384,
+        96
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/bomber_sheet.png",
+      "label": "轰炸无人机 4 帧",
+      "expected": [
+        384,
+        96
+      ],
+      "exists": true,
+      "size": [
+        384,
+        96
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/sniper_sheet.png",
+      "label": "狙击机兵 4 帧",
+      "expected": [
+        384,
+        96
+      ],
+      "exists": true,
+      "size": [
+        384,
+        96
+      ],
+      "mode": "RGBA",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/guard_sheet.png",
+      "label": "核心卫队 4 帧",
+      "expected": [
+        512,
+        128
+      ],
+      "exists": true,
+      "size": [
+        512,
+        128
+      ],
+      "mode": "RGBA",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/boss_arbiter_sheet.png",
+      "label": "裁决者一阶段 4 帧",
+      "expected": [
+        1280,
+        320
+      ],
+      "exists": true,
+      "size": [
+        1280,
+        320
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/enemies/boss_core_sheet.png",
+      "label": "裁决者二阶段 4 帧",
+      "expected": [
+        1280,
+        320
+      ],
+      "exists": true,
+      "size": [
+        1280,
+        320
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/sky_highway.png",
+      "label": "雨夜高架天空层",
+      "expected": [
+        1920,
+        720
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        720
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/mid_highway.png",
+      "label": "雨夜高架中景层",
+      "expected": [
+        1920,
+        720
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        720
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/ground_highway.png",
+      "label": "雨夜高架地面层",
+      "expected": [
+        1920,
+        160
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        160
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/sky_core.png",
+      "label": "铁幕核心天空层",
+      "expected": [
+        1920,
+        720
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        720
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/mid_core.png",
+      "label": "铁幕核心中景层",
+      "expected": [
+        1920,
+        720
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        720
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bg/ground_core.png",
+      "label": "铁幕核心地面层",
+      "expected": [
+        1920,
+        160
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        160
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/effects/explosion_sheet.png",
+      "label": "爆炸 6 帧",
+      "expected": [
+        768,
+        128
+      ],
+      "exists": true,
+      "size": [
+        768,
+        128
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bullets/player_bullet.png",
+      "label": "玩家子弹",
+      "expected": [
+        48,
+        16
+      ],
+      "exists": true,
+      "size": [
+        48,
+        16
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/bullets/enemy_bullet.png",
+      "label": "敌方子弹",
+      "expected": [
+        32,
+        32
+      ],
+      "exists": true,
+      "size": [
+        32,
+        32
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/ui/heart.png",
+      "label": "生命图标",
+      "expected": [
+        64,
+        64
+      ],
+      "exists": true,
+      "size": [
+        64,
+        64
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "images/ui/portrait.png",
+      "label": "主角头像",
+      "expected": [
+        128,
+        128
+      ],
+      "exists": true,
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    }
+  ],
+  "license": {
+    "file": "assets/素材授权说明.md",
+    "exists": true
+  },
+  "notes": [
+    "缺失图片时游戏使用程序化占位素材，不影响运行。"
+  ],
+  "loading": [
+    {
+      "file": "loading/loading_bg.png",
+      "label": "加载背景",
+      "expected": [
+        1920,
+        1080
+      ],
+      "exists": true,
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "loading/loading_ring_sheet.png",
+      "label": "加载光环 8 帧",
+      "expected": [
+        1024,
+        128
+      ],
+      "exists": true,
+      "size": [
+        1024,
+        128
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    },
+    {
+      "file": "loading/logo_mark.png",
+      "label": "加载徽记",
+      "expected": [
+        512,
+        512
+      ],
+      "exists": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "size_ok": true
+    }
+  ],
+  "bgm": [
+    {
+      "file": "audio/bgm_title.ogg",
+      "label": "标题 BGM",
+      "exists": true,
+      "bytes": 1499214,
+      "ogg": true
+    },
+    {
+      "file": "audio/bgm_battle.ogg",
+      "label": "普通波次 BGM",
+      "exists": true,
+      "bytes": 2103115,
+      "ogg": true
+    },
+    {
+      "file": "audio/bgm_boss.ogg",
+      "label": "BOSS BGM",
+      "exists": true,
+      "bytes": 1528436,
+      "ogg": true
+    },
+    {
+      "file": "audio/bgm_coop.ogg",
+      "label": "双人 BGM",
+      "exists": true,
+      "bytes": 2232167,
+      "ogg": true
+    },
+    {
+      "file": "audio/bgm_victory.ogg",
+      "label": "胜利 BGM",
+      "exists": true,
+      "bytes": 329338,
+      "ogg": true
+    },
+    {
+      "file": "audio/bgm_gameover.ogg",
+      "label": "失败 BGM",
+      "exists": true,
+      "bytes": 195491,
+      "ogg": true
+    }
+  ],
+  "summary": {
+    "core_total": 8,
+    "core_missing": 0,
+    "optional_total": 19,
+    "loading_present": 3,
+    "loading_total": 3,
+    "bgm_present": 6,
+    "bgm_total": 6,
+    "licenses_present": true
+  }
+}
